@@ -1,0 +1,14 @@
+= Arduino STM32環境の構築手順
+
+ここでは、Windows 10環境にArduino IDE 1.8.2、STMマイコンボードとしてBlue Pillボードをターゲットとして説明します。 +
+
+== Arduino IDE環境の設定
+
+1)Arduino IDEのインストール +
+2)ARM gccのインストール +
+3)Arduino STM32環境のインストール +
+4)パソコンへのドライバー類のインストール +
+
+== STM32マイコンボードの設定(Blue Pill)
+
+
